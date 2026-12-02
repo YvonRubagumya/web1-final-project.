@@ -12,22 +12,22 @@
         <!-- i used href to add the home, about , servisces, team and contact for navigation through the wed page.  -->
         <nav>
           <ul>
-            <li>Home</li>
-            <li>About us</li>
-            <li>Services</a></li>
-            <li>Team</a></li>
-            <li>Contact</a></li>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Us</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>  
         </nav>
         <!-- i used for=search for adding the search box and id=search and in the box there is search writen in it  -->
-        <form class="search form"method="get">
+        <form class="search form" method="get">
             <label for="search"></label>
             <input type="text" id="search" name="search" placeholder="Search">
         </form>
     </header>
     <!-- i added the welcom banner using the main function to hold in place  the meain content on the page and using the img to add insert the image banner an i also add the P to add text using lorem after that i used herf to connect with us -->
     <main>
-        <section class="welcome-baner". id="home">
+        <section class="welcome-baner" id="home">
             <img src="images/main-banner.jpg" alt="">
             <h1>welcome to thre star media</h1>
             <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Deleniti eius harum ex dolores at inventore, soluta perferendis, dolorem laudantium alias eos corrupti distinctio laboriosam ullam accusamus, vitae veniam laborum expedita.</p>
@@ -92,6 +92,7 @@
                 <p>CEO and co owner</p>
                 <hr>
                 <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptatum voluptates reprehenderit rerum esse possimus dolorum officiis inventore et dolorem ullam a adipisci quam delectus ipsa, totam vel distinctio, doloremque excepturi.</p>
+            </article>
                 <article class="team member">
                     <img src="images/bob.jpg" alt="an arab men">
                     <h3>Bod rits</h3>
@@ -99,7 +100,7 @@
                     <hr>
                     <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vitae repudiandae ex ratione eligendi? Earum explicabo debitis rerum quod reprehenderit optio impedit adipisci quibusdam ipsam veniam. Voluptate quod tempore deleniti facilis.</p>
                 </article>
-            </article>
+            
             <!-- in this section i added emails section and message plus a send button -->
             <section class="contact" id="contact">
                 <h2>contact us</h2>
@@ -129,14 +130,14 @@
                 <form class="contact-form" method="get">
                     <div>
                         <label for="full-name">full name</label>
-                        <input type="type=text" id="full-name" name="full-name">
+                        <input type="text" id="full-name" name="full-name">
                     </div>
                     <div>
                         <label for="email">Email</label>
                         <input type="email" id="email" name="email">
                     </div>
                     <div>
-                        <label for="message>">Message</label>
+                        <label for="message">Message</label>
                         <textarea id="message" name="message"></textarea>
                     </div>
                     <button type="submit">send</button>
