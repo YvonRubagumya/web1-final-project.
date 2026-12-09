@@ -65,5 +65,9 @@ html{
 }
 
 .site-header nav a {
-    
+    display: block;
+    color: #c78c06;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
 }
