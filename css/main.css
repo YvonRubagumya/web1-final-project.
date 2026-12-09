@@ -54,3 +54,16 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+/* im adding the font family which will helps tell  html page what font will be used  */
+html{
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.site-header {
+    background-color: #222;
+    padding: 10px;
+}
+
+.site-header nav a {
+    
+}
