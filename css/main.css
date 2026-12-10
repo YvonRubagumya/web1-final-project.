@@ -131,3 +131,19 @@ img {
     background-color: #ffe6ac;
     padding: 10px;
 }
+
+.about-us .container{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 1em;
+}
+
+/* added again #ffe6ac  */
+.services-card{
+    background-color: #ffe6ac;
+    margin-bottom: 10px;
+}
+ 
+.services-card img {
+    width: 100%;
+}
