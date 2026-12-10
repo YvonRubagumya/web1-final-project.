@@ -71,3 +71,10 @@ html{
     text-align: center;
     text-decoration: none;
 }
+
+/* i highlighted the home link into at the top page */
+.site-header nav li:nth-of-type(1) a,
+.site-header nav a :hover{
+    background-color: #c78c06;
+    color:#222;
+}
