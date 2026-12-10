@@ -120,3 +120,14 @@ h2 {
     padding: 10px;
     margin-bottom: 10px;
 }
+
+/* this will stop the images from overflowing on phones  */
+img {
+    max-width: 100%;
+}
+
+/* i added the color #ffe6ac */
+.about-us {
+    background-color: #ffe6ac;
+    padding: 10px;
+}
