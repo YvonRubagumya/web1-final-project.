@@ -96,3 +96,15 @@ html{
         justify-content: space-evenly;
     }
 }
+
+/* i used container to keep the header content  centerd . so when you move it it adjust*/
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.site-header .container {
+    display: flex;
+    align-items: center;
+    gap: 1em;
+}
