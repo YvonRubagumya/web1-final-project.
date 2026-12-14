@@ -168,3 +168,12 @@ th {
 }
 
 /* added the footer  */
+footer {
+    background-color: #222;
+    color: #c78c06;
+    padding: 10px;
+}
+
+footer a {
+    color: #c78c06;
+}
