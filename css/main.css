@@ -1,4 +1,4 @@
-/* prompt i used chat to add the mayerweb css rest. (added the meyerweb css rest) */
+/* prompt i used chat to add the mayerweb css rest*/
 
 /* http://meyerweb.com/eric/tools/css/reset/ 
    v2.0 | 20110126
@@ -152,7 +152,7 @@ img {
 .section.one article{
     background-color: #ffe6ac;
 }
-
+ /* added the table for the working hours and the color */
 table {
     width: 100%;
 }
@@ -166,3 +166,5 @@ th {
     background-color: #ffe6ac;
     font-weight: bold;
 }
+
+/* added the footer  */
