@@ -63,7 +63,7 @@ header {
     background-color: #222;
     padding: 10px;
 }
-
+/* edded the c78c06 color */
 header .wrapper {
     background-color: #c78c06;
 }
@@ -91,7 +91,7 @@ header input{
     flex-grow: 1;
     padding: 5px;
 }
-
+/* i added the color to the header button  */
 header button{
     background-color: #222;
     color: #c78c06;
