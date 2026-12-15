@@ -58,7 +58,7 @@ table {
 html{
     font-family: "Open Sans", sans-serif;
 }
-
+/* added the #222 color to the background */
 header {
     background-color: #222;
     padding: 10px;
@@ -198,6 +198,11 @@ section.one article img {
     width: 100%;
 }
 
-section.contact label{
-    
+section.contact label {
+    display: block;
+}
+
+section.contact input,
+section.contact textarea {
+
 }
