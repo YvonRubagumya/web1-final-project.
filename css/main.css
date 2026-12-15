@@ -214,3 +214,9 @@ section.contact textarea {
 section.contact textarea {
     height: 120px;
 }
+
+section.contact button {
+    background-color: #222;
+    color:#c78c06;
+    padding: 5px;
+}
