@@ -83,7 +83,7 @@ nav li:nth-of-type(1) a {
     color: #222;
 }
 
-header{
+header form {
     display: flex;
 }
 
