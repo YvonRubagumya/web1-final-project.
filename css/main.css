@@ -201,8 +201,16 @@ section.one article img {
 section.contact label {
     display: block;
 }
-
+/* i stacked the contact us form */
 section.contact input,
 section.contact textarea {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 5px;
+    margin-bottom: 10px;
+}
 
+section.contact textarea {
+    height: 120px;
 }
