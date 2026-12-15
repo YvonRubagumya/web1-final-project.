@@ -56,12 +56,16 @@ table {
 }
 /* im adding the font family which will helps tell  html page what font will be used  */
 html{
-    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-family: "Open Sans", sans-serif;
 }
 
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
+header {
+    background-color: #222;
+    padding: 10px;
+}
+
+header .wrapper {
+    background-color: #c78c06;
 }
 
 nav a {
@@ -74,106 +78,126 @@ nav a {
 }
 
 /* i highlighted the home link into at the top page */
-nav a:hover, nav a:active {
+nav li:nth-of-type(1) a {
     background-color: #c78c06;
-    color:#222;
+    color: #222;
 }
 
-/* i changed the header layout to 760 px  */
-@media screen and (min-width: 760px) {
-    nav ul {
-        display: flex;
-        align-wrap: wrap;
-        
-    }
-
-    nav li {
-        display: flex;
-        flex-grow: 1;
-    }
-
-    nav ul a {
-        flex-grow: 1;
-    }
-}
-
-/* i used container to keep the header content  centerd . so when you move it it adjust*/
-.flexer {
+header{
     display: flex;
-    gap: 0 1em;
 }
 
-header {
+header input{
+    flex-grow: 1;
+    padding: 5px;
+}
+
+header button{
     background-color: #222;
-    padding: 10px;
+    color: #c78c06;
+    border: 1px solid #c78c06;
+    padding: 5px;
+}
+
+section.four{
+    display: grid;
+    grid-template-areas: "main";
+    align-items: center;
+    background-color: #222;
+    color: white;
+}
+
+section.four img {
+    grid-area: main;
+    width: 100%;
+}
+
+section.four div {
+    grid-area: main;
+    padding:10px
 }
 
 h1{
     font-size: 2.2em;
-    padding: 0.5em;
+    font-weight: bold;
     margin-bottom: 1rem;
 }
 
-h2 {
+section.four a,
+section.four botton {
+    display: block;
+    width: 50%;
+    box-sizing: border-box;
+    background-color: #c78c06;
+    color: #222;
+    padding: 10px;
+    margin-top: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+
+section.three{
+    background-color: #ffe6ac;
+    padding: 10px;
+}
+section.three img {
+    display: block;
+    width: 100%;
+}
+
+h2{
     font-size: 24px;
     font-weight: bold;
-    padding: 10px;
     margin-bottom: 10px;
+}
+
+section.two article {
+    background-color: #ffe6ac;
+    margin-bottom: 1px;
+}
+
+section.two article img {
+    display: block;
+    width: 100%;
 }
 
 h3 {
     font-size: 1.6em;
+    font-weight: bold;
     padding: 0.5em;
 }
 
-/* this will stop the images from overflowing on phones */
-img {
-    max-width: 100%;
-}
-
-/* i added the color #ffe6ac */
-.about-us {
-    background-color: #ffe6ac;
-    padding: 10px;
-}
-
-.maps {
-    width: 100%;
-    height: 35vw;
-}
-
-/* added again #ffe6ac to the section */
-.section.one article {
-    display: grid;
-    grid-template-columns: repeat(2,1fr);
-    gap: 1em;
-}
- 
-.section.one article{
-    background-color: #ffe6ac;
-}
- /* added the table for the working hours and the color */
-table {
-    width: 100%;
-}
-
-th, td {
-    border: 1px solid #222;
-    padding: 10px;
-}
-
-th {
-    background-color: #ffe6ac;
-    font-weight: bold;
-}
-
-/* added the footer  */
-footer {
+section.two article a,
+section.two article button {
+    display: block;
+    width: 40%;
+    box-sizing: border-box;
     background-color: #222;
-    color: #c78c06;
+    color: white;
     padding: 10px;
+    margin: 10px;
+    text-align: center;
+    text-decoration: none;
 }
 
-footer a {
-    color: #c78c06;
+section.vision a,
+section.vision button {
+    background-color: #222;
+    color:white;
+    border: 1px solid #c78c06
+}
+
+section.one article {
+    background-color: #ffe6ac;
+    margin-bottom: 10px;
+}
+
+section.one article img {
+    display: block;
+    width: 100%;
+}
+
+section.contact label{
+    
 }
