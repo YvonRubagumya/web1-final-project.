@@ -220,3 +220,9 @@ section.contact button {
     color:#c78c06;
     padding: 5px;
 }
+/* made the top sprerad verticaly when expand */
+@media screen and (min-width: 760px) {
+    nav ul{
+        display: flex;
+    }
+}
